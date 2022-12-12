@@ -19,4 +19,4 @@
 
 ## Information
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Change Log](https://github.com/xuzhou-99/audit/blob/main/CHANGELOG.md)
